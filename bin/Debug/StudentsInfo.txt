@@ -1,0 +1,12 @@
+Student,101,Ziad Hegagy,CS
+Course,CS101,Programing,3,1
+Course,IT101,IT,3,2
+Grade,Quiz,56,100,10
+Grade,Assighment,60,100,40
+Grade,Final,100,100,60
+Grade,Quiz,77,100,70
+EndStudent
+Student,102,Abdo Mahmoud,CS
+EndStudent
+Student,103,Oday,IT
+EndStudent
